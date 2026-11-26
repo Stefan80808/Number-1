@@ -1,0 +1,15 @@
+C:\Users\st\NEWTESTPROJECT\obj\Debug\net9.0\NEWTESTPROJECT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st\NEWTESTPROJECT\obj\Debug\net9.0\NEWTESTPROJECT.AssemblyInfoInputs.cache
+C:\Users\st\NEWTESTPROJECT\obj\Debug\net9.0\NEWTESTPROJECT.AssemblyInfo.cs
+C:\Users\st\NEWTESTPROJECT\obj\Debug\net9.0\NEWTESTPROJECT.csproj.CoreCompileInputs.cache
+C:\Users\st\NEWTESTPROJECT\obj\Debug\net9.0\NEWTESTPROJECT.sourcelink.json
+C:\Users\st\NEWTESTPROJECT\bin\Debug\net9.0\NEWTESTPROJECT.exe
+C:\Users\st\NEWTESTPROJECT\bin\Debug\net9.0\NEWTESTPROJECT.deps.json
+C:\Users\st\NEWTESTPROJECT\bin\Debug\net9.0\NEWTESTPROJECT.runtimeconfig.json
+C:\Users\st\NEWTESTPROJECT\bin\Debug\net9.0\NEWTESTPROJECT.dll
+C:\Users\st\NEWTESTPROJECT\bin\Debug\net9.0\NEWTESTPROJECT.pdb
+C:\Users\st\NEWTESTPROJECT\obj\Debug\net9.0\NEWTESTPROJECT.dll
+C:\Users\st\NEWTESTPROJECT\obj\Debug\net9.0\refint\NEWTESTPROJECT.dll
+C:\Users\st\NEWTESTPROJECT\obj\Debug\net9.0\NEWTESTPROJECT.pdb
+C:\Users\st\NEWTESTPROJECT\obj\Debug\net9.0\NEWTESTPROJECT.genruntimeconfig.cache
+C:\Users\st\NEWTESTPROJECT\obj\Debug\net9.0\ref\NEWTESTPROJECT.dll
